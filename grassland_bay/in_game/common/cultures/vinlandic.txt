@@ -1,0 +1,21 @@
+﻿vinlandic_culture = {
+	language = vinlandic_dialect
+	
+	color = color_culture_vinlandic
+	
+	tags = { icelandic_gfx norwegian_gfx western_european_gfx european_gfx }
+
+	opinions = {
+		icelandic = kindred
+		norn_culture = positive
+		norwegian = positive
+		norse_gael = positive
+	}
+
+	culture_groups = {
+		scandinavian_group
+		vinlandic_group
+	}
+	
+	use_patronym = yes
+}

@@ -1,0 +1,25 @@
+﻿norse_catholic = { 
+	color = color_religion_norse_catholic
+	group = christian
+	
+	language = latin_language
+	
+	religious_aspects = 3
+	has_religious_influence = yes
+	
+	definition_modifier = {
+		tolerance_heathen = 1.5
+		monthly_religious_influence = 0.1
+		
+		can_have_monasteries = yes
+		maximum_religious_influence = 900
+
+	}
+	
+	opinions = {
+		catholic = kindred
+		norse = positive
+	}
+	
+	tags = { catholic_gfx western_christian_gfx christian_gfx abrahamic_gfx }
+}

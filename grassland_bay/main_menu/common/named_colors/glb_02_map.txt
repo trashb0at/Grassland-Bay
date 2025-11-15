@@ -1,0 +1,9 @@
+﻿
+colors = {
+	#Cultures
+	color_culture_vinlandic = rgb { 120 50 195 }
+
+	#Religions
+	color_religion_norse_catholic = rgb { 200 200 115 }
+}
+

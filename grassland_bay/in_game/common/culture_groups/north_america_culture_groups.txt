@@ -1,0 +1,10 @@
+﻿# avoid naming the same as Cultures and Languages
+
+vinlandic_group = {
+	country_modifier = {
+	}
+	character_modifier = {
+	}
+	location_modifier = {
+	}
+}
