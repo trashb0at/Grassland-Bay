@@ -1,0 +1,11 @@
+﻿{
+	"name":	"vinland mod (temp name)",
+	"id":	"grassland_bay",
+	"version":	"0.1",
+	"supported_game_version":	"1.0.1",
+	"short_description":	"temp desc",
+	"tags":	["Advancements", "Alternative history", "Events", "Flags", "Gameplay", "Map", "Religion"],
+	"relationships":	[],
+	"game_custom_data":	{
+}
+}
